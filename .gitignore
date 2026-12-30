@@ -1,0 +1,14 @@
+# Python environment
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+
+# Secrets
+.env
+
+# System files
+desktop.ini
+Thumbs.db
